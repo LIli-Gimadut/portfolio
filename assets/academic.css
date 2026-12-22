@@ -1,0 +1,18 @@
+.intro .button + .button { margin-top: .65rem; }
+#academic { scroll-margin-top: 1rem; }
+#academic h2 { margin: .6rem 0 1rem; }
+.academic-intro { max-width: 78ch; margin-bottom: 1.75rem; font-size: 1.1rem; }
+.academic-columns { display: grid; grid-template-columns: 1fr 1.1fr; gap: 1.25rem; }
+.academic-columns .case:first-child { --card: #eee5ff; }
+.academic-columns .case:last-child { --card: #e3f6ff; }
+#academic .case p:not(.eyebrow) { margin-top: 1rem; }
+#academic details { margin-top: .65rem; padding: .7rem 1rem; border-radius: 1rem; background: var(--paper); }
+#academic summary { font-weight: 700; cursor: pointer; }
+#academic summary:hover { color: var(--cobalt); }
+.academic-ai { margin-top: 1.25rem; --card: #e0f8ec; }
+.academic-ai p { max-width: 85ch; }
+.academic-ai .button { margin-top: 1rem; max-width: 100%; white-space: normal; text-align: center; }
+@media (max-width: 54rem) {
+  .academic-columns { grid-template-columns: 1fr; }
+  #academic { overflow-wrap: break-word; }
+}
